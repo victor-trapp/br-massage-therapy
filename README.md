@@ -61,16 +61,7 @@ Then open http://localhost:3000.
 2. In [Vercel](https://vercel.com/new), choose **Add New → Project** and import the repository.
    Vercel detects Next.js automatically, so keep the default build settings.
 3. Click **Deploy**. Your site will be live at a `*.vercel.app` address.
-4. **Set the site URL.** Once your own domain is connected (see below), go to
-   **Project → Settings → Environment Variables** and add:
-
-   ```
-   NEXT_PUBLIC_SITE_URL = https://www.your-domain.co.uk
-   ```
-
-   Use your real domain, with `https://` and no trailing slash. Then redeploy (**Deployments → ⋯ → Redeploy**).
-
-   This URL is used for canonical links, social sharing previews, `sitemap.xml`, `robots.txt` and the structured data for search engines. Until it is set, the site falls back to Vercel's production URL (`VERCEL_PROJECT_PRODUCTION_URL`). The logic is in `siteUrl` in `src/data/business.ts`. See `.env.example`.
+4. **Site URL.** The site's public address is `https://brmassagetherapy.co.uk`. On Vercel it is used automatically for canonical links, social sharing previews, `sitemap.xml`, `robots.txt` and the structured data for search engines, so the `*.vercel.app` address is never treated as the main URL. If the domain ever changes, set `NEXT_PUBLIC_SITE_URL` in **Project → Settings → Environment Variables** (with `https://` and no trailing slash) and redeploy. The logic is in `siteUrl` in `src/data/business.ts`. See `.env.example`.
 
 ---
 

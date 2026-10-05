@@ -10,15 +10,16 @@
  * The public URL of the site, used for canonical links, social sharing
  * images, the sitemap and structured data.
  *
- * Set NEXT_PUBLIC_SITE_URL in Vercel (Project → Settings → Environment
- * Variables) once your domain is connected, e.g. https://www.yourdomain.co.uk
- * Until then, Vercel's production URL is used automatically.
+ * On Vercel (production and previews) this is always the real domain, so the
+ * *.vercel.app address is never used as the canonical URL. NEXT_PUBLIC_SITE_URL
+ * can override it if the domain ever changes. Locally it falls back to
+ * localhost.
  */
+const productionUrl = "https://brmassagetherapy.co.uk";
+
 export const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000")
+  (process.env.VERCEL ? productionUrl : "http://localhost:3000")
 ).replace(/\/$/, "");
 
 export const business = {
