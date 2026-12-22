@@ -1,4 +1,12 @@
+<div align="center">
+
 # BR Massage Therapy by Bruna Nowasck
+
+**Time to unwind. Care tailored to you.**
+
+<img src="docs/demo.gif" alt="Recording of the BR Massage Therapy site: the hero, treatments and prices, about me, the studio, reviews and how to find it" width="900">
+
+</div>
 
 Website for BR Massage Therapy, an independent massage therapist in Hanger Lane, West London.
 It is a single-page site built with Next.js (App Router), TypeScript and Tailwind CSS, and is ready to deploy on Vercel.
@@ -85,12 +93,15 @@ Vercel decides the exact DNS records for your project, so **copy the values Verc
 ## Project structure
 
 ```
+docs/                   demo.mjs records demo.gif, the recording at the top of this README
 public/images/          Optimised photographs and logo (named descriptively)
 scripts/                check-content.mjs: verifies prices, links and safeguards
 src/app/                layout (fonts, metadata), page, icons, OG image, sitemap, robots
 src/components/         One component per section (Header, Hero, Treatments, About, Studio, Reviews, FindUs, Footer, MobileCta)
 src/data/               All editable business content
 ```
+
+After changing the design, run `npm run build && node docs/demo.mjs` to record the GIF again. It needs ffmpeg.
 
 ## Design and accessibility notes
 
