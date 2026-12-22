@@ -72,9 +72,22 @@ export function Footer() {
       </div>
 
       <div className="border-t border-on-deep/10">
-        <p className="container-page py-6 text-sm text-on-deep-muted">
-          © <CurrentYear /> {business.fullName}. By appointment only.
-        </p>
+        <div className="container-page flex flex-col gap-2 py-6 text-sm text-on-deep-muted sm:flex-row sm:justify-between">
+          <p>
+            © <CurrentYear /> {business.fullName}. By appointment only.
+          </p>
+          <p>
+            Developed by Victor Antunes ·{" "}
+            <a
+              href="https://www.instagram.com/victorantunesdev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline-offset-4 hover:text-gold hover:underline"
+            >
+              @victorantunesdev<span className="sr-only"> on Instagram (opens in a new tab)</span>
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
